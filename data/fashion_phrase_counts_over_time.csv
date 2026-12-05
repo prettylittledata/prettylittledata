@@ -15,6 +15,7 @@ period,Term,Count
 2026-10-19,premium,1
 2026-10-19,premium winter,1
 2026-10-19,premium winter collection,1
+2026-10-19,runway,2
 2026-10-19,shorts,1
 2026-10-19,shorts dripcheck,1
 2026-10-19,shorts dripcheck streetwear,1
@@ -23,6 +24,7 @@ period,Term,Count
 2026-10-19,stock yaaranshort winterstyle,1
 2026-10-19,streetwear,3
 2026-10-19,styles,2
+2026-10-19,tiktok,1
 2026-10-19,trend,6
 2026-10-19,viral,1
 2026-10-19,wear,4
@@ -46,15 +48,15 @@ period,Term,Count
 2026-10-26,define,4
 2026-10-26,dripcheck,1
 2026-10-26,dripcheck streetwear,1
-2026-10-26,fashion,20
+2026-10-26,fashion,18
 2026-10-26,fashion trend,8
-2026-10-26,fashion trends,6
-2026-10-26,key,2
+2026-10-26,fashion trends,4
 2026-10-26,limited,1
 2026-10-26,limited stock,1
 2026-10-26,limited stock yaaranshort,1
 2026-10-26,magazine,4
 2026-10-26,new,7
+2026-10-26,personal,4
 2026-10-26,premium,1
 2026-10-26,premium winter,1
 2026-10-26,premium winter collection,1
@@ -68,17 +70,17 @@ period,Term,Count
 2026-10-26,stock,1
 2026-10-26,stock yaaranshort,1
 2026-10-26,stock yaaranshort winterstyle,1
-2026-10-26,straight,2
 2026-10-26,streetwear,1
 2026-10-26,style,4
 2026-10-26,taking,4
+2026-10-26,tiktok,1
 2026-10-26,trend,8
-2026-10-26,trends,12
+2026-10-26,trends,10
 2026-10-26,usa,2
 2026-10-26,viral,1
-2026-10-26,vogue,6
+2026-10-26,vogue,4
 2026-10-26,wear,6
-2026-10-26,winter,5
+2026-10-26,winter,3
 2026-10-26,winter collection,1
 2026-10-26,winter collection limited,1
 2026-10-26,winterstyle,1
@@ -88,45 +90,41 @@ period,Term,Count
 2026-10-26,yaaranshort winterstyle,1
 2026-10-26,yaaranshort winterstyle shorts,1
 2026-11-02,brands,4
-2026-11-02,fall,2
-2026-11-02,fall winter,2
 2026-11-02,fashion,6
 2026-11-02,fashion brands,4
 2026-11-02,fashion trends,2
 2026-11-02,instead,2
-2026-11-02,key,2
-2026-11-02,know,2
 2026-11-02,luxury,2
 2026-11-02,luxury fashion,2
 2026-11-02,magazine,1
 2026-11-02,people,2
 2026-11-02,people wearing,2
+2026-11-02,print,4
 2026-11-02,streetwear,3
 2026-11-02,trend,6
 2026-11-02,trending,2
-2026-11-02,trends,4
-2026-11-02,vogue,2
+2026-11-02,trends,2
 2026-11-02,wear,2
 2026-11-02,wearing,2
-2026-11-02,winter,4
+2026-11-02,winter,2
 2026-11-09,bold,3
 2026-11-09,cannabis,2
-2026-11-09,chinese,4
 2026-11-09,collection,1
 2026-11-09,color,1
 2026-11-09,discover,1
-2026-11-09,fall,3
-2026-11-09,fall winter,2
-2026-11-09,fashion,15
+2026-11-09,fall,5
+2026-11-09,fall winter,4
+2026-11-09,fall winter fashion,4
+2026-11-09,fashion,17
 2026-11-09,fashion trend,10
-2026-11-09,fashion trends,4
+2026-11-09,fashion trends,6
 2026-11-09,favourite,4
+2026-11-09,funny,1
 2026-11-09,game,2
 2026-11-09,graphic,1
 2026-11-09,jacket,4
 2026-11-09,jane,1
-2026-11-09,key,2
-2026-11-09,know,2
+2026-11-09,know,4
 2026-11-09,life,1
 2026-11-09,loud,3
 2026-11-09,mary,1
@@ -134,22 +132,22 @@ period,Term,Count
 2026-11-09,modern,1
 2026-11-09,neon,6
 2026-11-09,outfits,1
-2026-11-09,perfect,2
-2026-11-09,season,2
+2026-11-09,season,4
 2026-11-09,shirt,1
 2026-11-09,spring,2
 2026-11-09,streetwear,8
 2026-11-09,style,7
 2026-11-09,stylish,1
+2026-11-09,stylish outfits,1
 2026-11-09,trend,10
-2026-11-09,trends,6
+2026-11-09,trends,8
 2026-11-09,trendy,1
 2026-11-09,vibes,1
-2026-11-09,vogue,6
+2026-11-09,vogue,8
 2026-11-09,wear,2
-2026-11-09,winter,2
-2026-11-09,winter fashion,2
-2026-11-09,winter fashion trends,2
+2026-11-09,winter,4
+2026-11-09,winter fashion,4
+2026-11-09,winter fashion trends,4
 2026-11-09,wwd,2
 2026-11-16,black,1
 2026-11-16,bold,1
@@ -187,7 +185,6 @@ period,Term,Count
 2026-11-16,sweatshirt,1
 2026-11-16,trend,4
 2026-11-16,trends,4
-2026-11-16,trip,1
 2026-11-16,vibes,2
 2026-11-16,vintage,2
 2026-11-16,wear,8
@@ -213,276 +210,287 @@ period,Term,Count
 2026-11-23,luxury fashion,2
 2026-11-23,men,4
 2026-11-23,new,1
-2026-11-23,pants,2
 2026-11-23,set,2
 2026-11-23,trend,10
 2026-11-23,trends,2
 2026-11-23,wearing,2
 2026-11-23,wedding,2
+2026-11-23,welcome,2
 2026-11-23,wwd,4
-2026-11-30,affordable,4
 2026-11-30,ahead,7
 2026-11-30,ahead curve,6
-2026-11-30,american,7
-2026-11-30,american fashion,4
-2026-11-30,american fashion trending,3
-2026-11-30,beautiful,8
-2026-11-30,best,8
+2026-11-30,american,6
+2026-11-30,american fashion,3
+2026-11-30,aquamarine,6
+2026-11-30,best,12
 2026-11-30,biggest,6
 2026-11-30,black,9
 2026-11-30,brands,4
-2026-11-30,brown,6
 2026-11-30,cast,4
+2026-11-30,casual,4
 2026-11-30,celebrities,6
-2026-11-30,chinese,2
-2026-11-30,classy,11
-2026-11-30,classy affordable,3
-2026-11-30,clothing,5
+2026-11-30,classy,5
+2026-11-30,clothing,4
 2026-11-30,coats,7
-2026-11-30,collection,13
-2026-11-30,collection limited,1
-2026-11-30,collection limited stock,1
-2026-11-30,college,6
-2026-11-30,color,13
-2026-11-30,colour,6
+2026-11-30,collection,6
+2026-11-30,collection limited,2
+2026-11-30,collection limited stock,2
+2026-11-30,color,15
+2026-11-30,color trend,6
+2026-11-30,colour,8
 2026-11-30,cosmopolitan,6
-2026-11-30,crazyfashion,3
-2026-11-30,crazyfashion shorts,3
-2026-11-30,crazyfashion shorts viral,3
+2026-11-30,crazyfashion,4
+2026-11-30,crazyfashion shorts,4
+2026-11-30,crazyfashion shorts viral,4
 2026-11-30,curve,6
-2026-11-30,cute,7
-2026-11-30,cute classy,4
-2026-11-30,cute classy affordable,3
-2026-11-30,daily,1
+2026-11-30,daily,2
 2026-11-30,define,3
-2026-11-30,destination,5
+2026-11-30,destination,7
 2026-11-30,destination women,4
 2026-11-30,destination women fashion,4
-2026-11-30,discover,16
-2026-11-30,discover latest,5
-2026-11-30,discover trendy,5
-2026-11-30,dress,11
-2026-11-30,dresses,5
-2026-11-30,dripcheck,1
-2026-11-30,dripcheck streetwear,1
-2026-11-30,effortless,4
-2026-11-30,elegance,6
-2026-11-30,elegant,9
+2026-11-30,discover,14
+2026-11-30,discover trendy,4
+2026-11-30,discover world,5
+2026-11-30,discover world street,5
+2026-11-30,dress,4
+2026-11-30,dripcheck,2
+2026-11-30,dripcheck streetwear,2
+2026-11-30,effortless,3
+2026-11-30,elegance,5
+2026-11-30,elegant,8
 2026-11-30,elle,4
-2026-11-30,ethnic,4
-2026-11-30,ethnic wear,4
-2026-11-30,explore,4
+2026-11-30,explore,8
+2026-11-30,explore latest,5
+2026-11-30,explore latest fashion,5
 2026-11-30,fall,4
 2026-11-30,fall winter,2
-2026-11-30,fashion,126
+2026-11-30,fall winter fashion,2
+2026-11-30,fashion,138
 2026-11-30,fashion brands,4
-2026-11-30,fashion look,2
-2026-11-30,fashion outfit,4
-2026-11-30,fashion outfit inspiration,4
+2026-11-30,fashion look,4
+2026-11-30,fashion outfit,3
+2026-11-30,fashion outfit inspiration,3
 2026-11-30,fashion people,6
 2026-11-30,fashion people wearing,6
-2026-11-30,fashion trend,20
+2026-11-30,fashion shorts,4
+2026-11-30,fashion street,5
+2026-11-30,fashion street style,5
+2026-11-30,fashion stylish,4
+2026-11-30,fashion stylish outfits,3
+2026-11-30,fashion trend,18
 2026-11-30,fashion trend surprisingly,8
-2026-11-30,fashion trending,4
-2026-11-30,fashion trending style,3
-2026-11-30,fashion trends,23
-2026-11-30,fashion trends discover,4
-2026-11-30,fashion trends woman,4
-2026-11-30,fashiontrends,16
+2026-11-30,fashion trending,3
+2026-11-30,fashion trends,25
+2026-11-30,fashion trends discover,3
+2026-11-30,fashion trends stunning,5
+2026-11-30,fashion trends woman,3
+2026-11-30,fashion women,3
+2026-11-30,fashiontrends,14
 2026-11-30,favourite,1
-2026-11-30,fit,8
-2026-11-30,foryou,3
-2026-11-30,foryou fyp,3
-2026-11-30,foryou fyp love,3
+2026-11-30,fit,5
+2026-11-30,foryou,4
+2026-11-30,foryou fyp,4
+2026-11-30,foryou fyp love,4
+2026-11-30,friends,4
 2026-11-30,fringe,6
+2026-11-30,funny,2
 2026-11-30,fyp,4
-2026-11-30,fyp love,3
-2026-11-30,fyp love crazyfashion,3
+2026-11-30,fyp love,4
+2026-11-30,fyp love crazyfashion,4
 2026-11-30,game,2
-2026-11-30,girls,5
-2026-11-30,girls looking,3
-2026-11-30,girls looking cute,3
+2026-11-30,girls,1
 2026-11-30,group,6
-2026-11-30,grwm,3
 2026-11-30,history,13
 2026-11-30,hola,2
-2026-11-30,humor,3
-2026-11-30,ideas,7
-2026-11-30,ideas women,4
-2026-11-30,inspiration,7
-2026-11-30,inspiration styling,4
-2026-11-30,inspiration styling tips,4
-2026-11-30,jacket,12
-2026-11-30,jeans,8
+2026-11-30,humor,4
+2026-11-30,humor usa,3
+2026-11-30,humor usa foryou,3
+2026-11-30,ideas,8
+2026-11-30,important,6
+2026-11-30,inspiration,8
+2026-11-30,inspiration styling,3
+2026-11-30,inspiration styling tips,3
+2026-11-30,jacket,4
+2026-11-30,jeans,10
 2026-11-30,just,7
 2026-11-30,know,5
 2026-11-30,kurta,5
-2026-11-30,latest,17
-2026-11-30,latest fashion,4
-2026-11-30,latest fashion trends,4
+2026-11-30,latest,14
+2026-11-30,latest fashion,8
+2026-11-30,latest fashion trends,8
 2026-11-30,life,1
 2026-11-30,like,6
-2026-11-30,limited,1
-2026-11-30,limited stock,1
-2026-11-30,limited stock yaaranshort,1
-2026-11-30,long,10
+2026-11-30,limited,2
+2026-11-30,limited stock,2
+2026-11-30,limited stock yaaranshort,2
+2026-11-30,long,9
 2026-11-30,long history,8
-2026-11-30,look,9
-2026-11-30,looking,16
-2026-11-30,looking cute,3
-2026-11-30,looking cute classy,3
-2026-11-30,looks,3
-2026-11-30,love,11
-2026-11-30,love crazyfashion,3
-2026-11-30,love crazyfashion shorts,3
-2026-11-30,luxury,7
+2026-11-30,look,12
+2026-11-30,looking,11
+2026-11-30,looks,10
+2026-11-30,love,13
+2026-11-30,love crazyfashion,4
+2026-11-30,love crazyfashion shorts,4
+2026-11-30,luxury,8
 2026-11-30,luxury fashion,1
 2026-11-30,magazine,2
 2026-11-30,make,4
 2026-11-30,march,1
-2026-11-30,meesho,9
-2026-11-30,meesho girls,3
-2026-11-30,meesho girls looking,3
-2026-11-30,meesho meesho,3
-2026-11-30,meesho meesho ootd,3
-2026-11-30,meesho ootd,3
-2026-11-30,men,26
-2026-11-30,men fashion,14
-2026-11-30,mensfashion,6
-2026-11-30,modern,3
+2026-11-30,men,29
+2026-11-30,men fashion,15
+2026-11-30,mensfashion,7
+2026-11-30,modern,4
 2026-11-30,moment,1
-2026-11-30,muse,8
-2026-11-30,muse destination,4
-2026-11-30,muse destination women,4
-2026-11-30,muse usafashion,4
-2026-11-30,muse usafashion american,4
-2026-11-30,needs,4
-2026-11-30,needs try,4
-2026-11-30,needs try style,4
-2026-11-30,new,11
+2026-11-30,muse,6
+2026-11-30,muse destination,3
+2026-11-30,muse destination women,3
+2026-11-30,muse usafashion,3
+2026-11-30,muse usafashion american,3
+2026-11-30,needs,3
+2026-11-30,needs try,3
+2026-11-30,needs try style,3
+2026-11-30,new,13
 2026-11-30,old,3
-2026-11-30,ootd,3
 2026-11-30,outerwear,10
 2026-11-30,outerwear fashion,8
 2026-11-30,outerwear fashion trend,8
-2026-11-30,outfit,21
-2026-11-30,outfit ideas,5
+2026-11-30,outfit,24
+2026-11-30,outfit ideas,8
 2026-11-30,outfit inspiration,5
-2026-11-30,outfit inspiration styling,4
-2026-11-30,outfitideas,5
-2026-11-30,outfits,7
-2026-11-30,pants,3
+2026-11-30,outfit inspiration styling,3
+2026-11-30,outfits,16
+2026-11-30,outfits stylish,5
+2026-11-30,outfits stylish looks,5
+2026-11-30,pantone,6
 2026-11-30,people,9
 2026-11-30,people wearing,6
-2026-11-30,perfect,3
-2026-11-30,premium,4
-2026-11-30,premium winter,1
-2026-11-30,premium winter collection,1
+2026-11-30,personal,1
+2026-11-30,premium,6
+2026-11-30,premium winter,2
+2026-11-30,premium winter collection,2
+2026-11-30,print,1
 2026-11-30,reader,3
 2026-11-30,rich,6
-2026-11-30,right,4
+2026-11-30,right,3
+2026-11-30,runway,3
+2026-11-30,runways,2
 2026-11-30,season,9
 2026-11-30,set,2
-2026-11-30,sets,5
-2026-11-30,shirt,6
-2026-11-30,shirts,1
-2026-11-30,shorts,30
-2026-11-30,shorts dripcheck,1
-2026-11-30,shorts dripcheck streetwear,1
-2026-11-30,shorts trending,5
-2026-11-30,shorts viral,5
-2026-11-30,shorts viral youtubeshorts,3
-2026-11-30,shortsfeed,4
+2026-11-30,shirt,12
+2026-11-30,shirts,3
+2026-11-30,shopping,4
+2026-11-30,shorts,32
+2026-11-30,shorts discover,3
+2026-11-30,shorts discover world,3
+2026-11-30,shorts dripcheck,2
+2026-11-30,shorts dripcheck streetwear,2
+2026-11-30,shorts viral,6
+2026-11-30,shorts viral youtubeshorts,4
 2026-11-30,shortvideo,3
-2026-11-30,skirt,6
-2026-11-30,spring,2
+2026-11-30,spring,6
 2026-11-30,start,3
 2026-11-30,stay,5
-2026-11-30,stock,1
-2026-11-30,stock yaaranshort,1
-2026-11-30,stock yaaranshort winterstyle,1
-2026-11-30,straight,4
-2026-11-30,street,5
-2026-11-30,street style,5
-2026-11-30,streetwear,3
-2026-11-30,style,42
-2026-11-30,style muse,8
-2026-11-30,style muse destination,4
-2026-11-30,style muse usafashion,4
+2026-11-30,stock,2
+2026-11-30,stock yaaranshort,2
+2026-11-30,stock yaaranshort winterstyle,2
+2026-11-30,street,24
+2026-11-30,street fashion,6
+2026-11-30,street fashion street,5
+2026-11-30,street outfits,5
+2026-11-30,street outfits stylish,5
+2026-11-30,street style,11
+2026-11-30,street style explore,5
+2026-11-30,streetwear,6
+2026-11-30,stunning,8
+2026-11-30,stunning street,5
+2026-11-30,stunning street outfits,5
+2026-11-30,style,48
+2026-11-30,style explore,5
+2026-11-30,style explore latest,5
+2026-11-30,style muse,6
+2026-11-30,style muse destination,3
+2026-11-30,style muse usafashion,3
 2026-11-30,styles,2
-2026-11-30,styling,11
-2026-11-30,styling tips,4
-2026-11-30,styling tips latest,4
+2026-11-30,styling,10
+2026-11-30,styling tips,3
+2026-11-30,styling tips latest,3
 2026-11-30,stylish,23
-2026-11-30,suits,7
-2026-11-30,surprisingly,10
+2026-11-30,stylish looks,5
+2026-11-30,stylish outfits,3
+2026-11-30,surprisingly,12
 2026-11-30,surprisingly long,8
 2026-11-30,surprisingly long history,8
 2026-11-30,sweatshirt,2
 2026-11-30,taking,2
+2026-11-30,tiktok,2
 2026-11-30,time,4
 2026-11-30,timeless,6
-2026-11-30,tips,4
-2026-11-30,tips latest,4
-2026-11-30,tips latest fashion,4
-2026-11-30,trend,46
+2026-11-30,tips,3
+2026-11-30,tips latest,3
+2026-11-30,tips latest fashion,3
+2026-11-30,trend,49
 2026-11-30,trend surprisingly,8
 2026-11-30,trend surprisingly long,8
 2026-11-30,trend wear,8
 2026-11-30,trend wear fashion,3
-2026-11-30,trending,11
-2026-11-30,trending style,3
-2026-11-30,trending style muse,3
-2026-11-30,trends,40
-2026-11-30,trends discover,4
-2026-11-30,trends discover trendy,4
+2026-11-30,trending,8
+2026-11-30,trends,41
+2026-11-30,trends discover,3
+2026-11-30,trends discover trendy,3
+2026-11-30,trends stunning,5
+2026-11-30,trends stunning street,5
 2026-11-30,trends wear,6
-2026-11-30,trends woman,4
-2026-11-30,trends woman needs,4
+2026-11-30,trends woman,3
+2026-11-30,trends woman needs,3
 2026-11-30,trendy,14
-2026-11-30,trip,3
-2026-11-30,try,10
-2026-11-30,try style,4
-2026-11-30,try style muse,4
+2026-11-30,try,8
+2026-11-30,try style,3
+2026-11-30,try style muse,3
 2026-11-30,underwear,8
 2026-11-30,underwear outerwear,8
 2026-11-30,underwear outerwear fashion,8
-2026-11-30,upgrade,7
-2026-11-30,upgrade winter,4
-2026-11-30,usa,2
-2026-11-30,usafashion,4
-2026-11-30,usafashion american,4
-2026-11-30,usafashion american fashion,4
+2026-11-30,upgrade,4
+2026-11-30,usa,3
+2026-11-30,usa foryou,3
+2026-11-30,usa foryou fyp,3
+2026-11-30,usafashion,3
+2026-11-30,usafashion american,3
+2026-11-30,usafashion american fashion,3
 2026-11-30,vintage,2
-2026-11-30,viral,19
-2026-11-30,viral youtubeshorts,3
-2026-11-30,viral youtubeshorts fashiontrends,3
+2026-11-30,viral,20
+2026-11-30,viral fashion,3
+2026-11-30,viral youtubeshorts,4
+2026-11-30,viral youtubeshorts fashiontrends,4
 2026-11-30,vogue,2
-2026-11-30,wear,41
+2026-11-30,wear,42
 2026-11-30,wear fashion,3
 2026-11-30,wear fashion people,3
 2026-11-30,wearing,11
-2026-11-30,wedding,10
-2026-11-30,winter,35
-2026-11-30,winter collection,2
-2026-11-30,winter collection limited,1
-2026-11-30,winter fashion,8
-2026-11-30,winter fashion trends,6
-2026-11-30,winterstyle,1
-2026-11-30,winterstyle shorts,1
-2026-11-30,winterstyle shorts dripcheck,1
-2026-11-30,woman,4
-2026-11-30,woman needs,4
-2026-11-30,woman needs try,4
-2026-11-30,women,19
-2026-11-30,women fashion,10
-2026-11-30,women fashion outfit,4
+2026-11-30,wedding,6
+2026-11-30,welcome,4
+2026-11-30,winter,34
+2026-11-30,winter collection,3
+2026-11-30,winter collection limited,2
+2026-11-30,winter fashion,7
+2026-11-30,winter fashion trends,5
+2026-11-30,winterstyle,2
+2026-11-30,winterstyle shorts,2
+2026-11-30,winterstyle shorts dripcheck,2
+2026-11-30,woman,5
+2026-11-30,woman needs,3
+2026-11-30,woman needs try,3
+2026-11-30,women,16
+2026-11-30,women fashion,9
+2026-11-30,women fashion outfit,3
+2026-11-30,world,6
+2026-11-30,world street,5
+2026-11-30,world street fashion,5
 2026-11-30,wwd,2
-2026-11-30,yaaranshort,2
-2026-11-30,yaaranshort winterstyle,1
-2026-11-30,yaaranshort winterstyle shorts,1
-2026-11-30,year,8
+2026-11-30,yaaranshort,4
+2026-11-30,yaaranshort winterstyle,2
+2026-11-30,yaaranshort winterstyle shorts,2
+2026-11-30,year,10
 2026-11-30,years,5
 2026-11-30,young,5
-2026-11-30,youtubeshorts,5
-2026-11-30,youtubeshorts fashiontrends,3
+2026-11-30,youtubeshorts,6
+2026-11-30,youtubeshorts fashiontrends,4
