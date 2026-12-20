@@ -45,9 +45,10 @@ period,Term,Count
 2026-11-09,gen,4
 2026-11-09,good,10
 2026-11-09,good housekeeping,10
-2026-11-09,home,4
+2026-11-09,home,6
 2026-11-09,home decor,4
 2026-11-09,home decor trends,4
+2026-11-09,home trends,2
 2026-11-09,homes,4
 2026-11-09,house,2
 2026-11-09,house garden,2
@@ -67,6 +68,7 @@ period,Term,Count
 2026-11-09,real,2
 2026-11-09,real simple,2
 2026-11-09,room,2
+2026-11-09,rooms,2
 2026-11-09,saving,2
 2026-11-09,say,2
 2026-11-09,simple,2
@@ -82,7 +84,10 @@ period,Term,Count
 2026-11-09,studio,2
 2026-11-09,surprising,4
 2026-11-09,trend,4
-2026-11-09,trends,12
+2026-11-09,trends,14
+2026-11-09,veranda,2
+2026-11-09,want,4
+2026-11-09,zillow,6
 2026-11-16,according,8
 2026-11-16,according designers,2
 2026-11-16,according designers real,2
@@ -117,7 +122,6 @@ period,Term,Count
 2026-11-16,make,4
 2026-11-16,make home,4
 2026-11-16,makes,2
-2026-11-16,moment,4
 2026-11-16,outdated,2
 2026-11-16,personal,4
 2026-11-16,plus,2
@@ -221,7 +225,6 @@ period,Term,Count
 2026-11-30,buzzfeed,4
 2026-11-30,christmas,2
 2026-11-30,country,2
-2026-11-30,creative,2
 2026-11-30,dated,2
 2026-11-30,decor,10
 2026-11-30,decor finds,4
@@ -267,7 +270,6 @@ period,Term,Count
 2026-11-30,house garden,2
 2026-11-30,housekeeping,4
 2026-11-30,ideas,2
-2026-11-30,instead,4
 2026-11-30,interior,20
 2026-11-30,interior design,6
 2026-11-30,interior design trends,4
@@ -302,7 +304,6 @@ period,Term,Count
 2026-11-30,small apartments,2
 2026-11-30,small living,2
 2026-11-30,small living room,2
-2026-11-30,small space,2
 2026-11-30,southern,8
 2026-11-30,southern living,4
 2026-11-30,space,6
@@ -321,6 +322,7 @@ period,Term,Count
 2026-11-30,trends people,6
 2026-11-30,trends set,4
 2026-11-30,vintage,2
+2026-11-30,want,2
 2026-11-30,ways,4
 2026-11-30,yahoo,4
 2026-11-30,year,2
@@ -346,7 +348,6 @@ period,Term,Count
 2026-12-07,color,2
 2026-12-07,come,2
 2026-12-07,country,2
-2026-12-07,culturemap,2
 2026-12-07,dark,4
 2026-12-07,dark wood,4
 2026-12-07,dated,4
@@ -357,10 +358,10 @@ period,Term,Count
 2026-12-07,decorating,6
 2026-12-07,decorating trends,4
 2026-12-07,define,2
-2026-12-07,design,26
+2026-12-07,design,24
 2026-12-07,design experts,4
 2026-12-07,design trend,4
-2026-12-07,design trends,16
+2026-12-07,design trends,14
 2026-12-07,design trends going,2
 2026-12-07,design trends set,2
 2026-12-07,designers,24
@@ -374,7 +375,7 @@ period,Term,Count
 2026-12-07,forbes,4
 2026-12-07,forecast,2
 2026-12-07,friendly,2
-2026-12-07,garden,4
+2026-12-07,garden,2
 2026-12-07,gardens,8
 2026-12-07,gardens christmas,1
 2026-12-07,going,2
@@ -384,11 +385,11 @@ period,Term,Count
 2026-12-07,hgtv,2
 2026-12-07,holiday,8
 2026-12-07,holiday decorating,4
-2026-12-07,home,36
+2026-12-07,home,34
 2026-12-07,home decor,6
 2026-12-07,home decor trends,6
-2026-12-07,home design,10
-2026-12-07,home design trends,8
+2026-12-07,home design,8
+2026-12-07,home design trends,6
 2026-12-07,home look,4
 2026-12-07,home trends,10
 2026-12-07,home trends designers,6
@@ -455,7 +456,7 @@ period,Term,Count
 2026-12-07,tiny,2
 2026-12-07,tiny apartment,2
 2026-12-07,trend,8
-2026-12-07,trends,58
+2026-12-07,trends,56
 2026-12-07,trends according,4
 2026-12-07,trends designers,14
 2026-12-07,trends designers say,4
@@ -465,11 +466,14 @@ period,Term,Count
 2026-12-07,trends real simple,4
 2026-12-07,trends set,2
 2026-12-07,tricks,2
+2026-12-07,try,2
 2026-12-07,veranda,2
 2026-12-07,vintage,2
 2026-12-07,vogue,6
 2026-12-07,way,4
 2026-12-07,ways,2
+2026-12-07,ways make,2
+2026-12-07,ways make small,2
 2026-12-07,wood,4
 2026-12-07,yahoo,6
 2026-12-07,year,4
@@ -482,7 +486,7 @@ period,Term,Count
 2026-12-14,alt,16
 2026-12-14,alt class,16
 2026-12-14,alt class attachment,16
-2026-12-14,apartment,28
+2026-12-14,apartment,30
 2026-12-14,apartments,3
 2026-12-14,archiproducts,2
 2026-12-14,architects,5
@@ -491,37 +495,36 @@ period,Term,Count
 2026-12-14,architectural digest pro,3
 2026-12-14,architecture,24
 2026-12-14,area,3
-2026-12-14,art,7
+2026-12-14,art,8
 2026-12-14,attachment,16
 2026-12-14,attachment post,16
 2026-12-14,attachment post thumbnail,16
 2026-12-14,attention,4
 2026-12-14,australia,2
-2026-12-14,beautiful,25
+2026-12-14,beautiful,22
 2026-12-14,beautiful home,1
-2026-12-14,bedroom,10
+2026-12-14,bedroom,8
 2026-12-14,best,11
 2026-12-14,better,3
 2026-12-14,better homes,2
 2026-12-14,better homes gardens,2
 2026-12-14,big,9
-2026-12-14,bigger,8
-2026-12-14,biggest,3
-2026-12-14,biggest interior,3
+2026-12-14,bigger,7
+2026-12-14,biggest,2
+2026-12-14,biggest interior,2
 2026-12-14,biggest interior design,2
 2026-12-14,bring,6
 2026-12-14,bringing,5
 2026-12-14,brings,5
-2026-12-14,budget,5
-2026-12-14,budget friendly,4
 2026-12-14,building,16
 2026-12-14,building designed,3
 2026-12-14,buildings,7
 2026-12-14,buzzfeed,2
+2026-12-14,ceiling,4
 2026-12-14,center,21
 2026-12-14,century,5
 2026-12-14,century modern,2
-2026-12-14,christmas,20
+2026-12-14,christmas,21
 2026-12-14,christmas decor,4
 2026-12-14,city,9
 2026-12-14,class,64
@@ -537,73 +540,72 @@ period,Term,Count
 2026-12-14,community,5
 2026-12-14,completely,3
 2026-12-14,complex,3
-2026-12-14,concept,5
 2026-12-14,contemporary,4
 2026-12-14,country,2
-2026-12-14,cozy,10
-2026-12-14,creative,3
+2026-12-14,covered,5
+2026-12-14,cozy,11
 2026-12-14,cultural,8
-2026-12-14,culturemap,4
+2026-12-14,curtains,3
 2026-12-14,dark,5
 2026-12-14,dark wood,2
 2026-12-14,dated,4
 2026-12-14,december,7
-2026-12-14,decor,55
+2026-12-14,decor,60
 2026-12-14,decor discover,3
 2026-12-14,decor finds,2
-2026-12-14,decor ideas,20
+2026-12-14,decor ideas,26
 2026-12-14,decor trend,10
-2026-12-14,decorate,3
+2026-12-14,decorate,2
 2026-12-14,decorating,6
 2026-12-14,decorating trends,2
-2026-12-14,decoration,3
-2026-12-14,decorations,4
 2026-12-14,define,2
-2026-12-14,design,85
+2026-12-14,design,94
 2026-12-14,design experts,4
-2026-12-14,design home,3
-2026-12-14,design trend,7
-2026-12-14,design trends,45
+2026-12-14,design home,4
+2026-12-14,design ideas,3
+2026-12-14,design trend,10
+2026-12-14,design trends,44
 2026-12-14,designed,6
 2026-12-14,designers,19
 2026-12-14,designers say,4
 2026-12-14,designers swear,2
-2026-12-14,designs,5
-2026-12-14,desk,8
+2026-12-14,designs,6
+2026-12-14,desk,5
 2026-12-14,details,3
 2026-12-14,developments,3
 2026-12-14,different,5
 2026-12-14,digest,24
 2026-12-14,digest pro,3
-2026-12-14,discover,12
+2026-12-14,discover,11
 2026-12-14,discover beautiful,4
 2026-12-14,div,32
 2026-12-14,div class,16
 2026-12-14,div class rws,16
-2026-12-14,diy,10
+2026-12-14,diy,13
 2026-12-14,dollar,5
 2026-12-14,dollar tree,5
 2026-12-14,dominate,2
 2026-12-14,door,4
 2026-12-14,dream,5
 2026-12-14,dream home,3
-2026-12-14,easy,7
-2026-12-14,elegant,5
-2026-12-14,everyday,5
+2026-12-14,easy,5
+2026-12-14,elegant,4
+2026-12-14,everyday,4
 2026-12-14,excerpt,16
 2026-12-14,existing,3
 2026-12-14,experts,6
-2026-12-14,explore,3
 2026-12-14,fall,3
+2026-12-14,familiar,3
 2026-12-14,family,1
-2026-12-14,feel,6
+2026-12-14,feel,5
 2026-12-14,finds,7
 2026-12-14,floor,7
 2026-12-14,flooring,5
 2026-12-14,forecast,4
-2026-12-14,friendly,5
-2026-12-14,furniture,8
+2026-12-14,friendly,4
+2026-12-14,furniture,7
 2026-12-14,gardens,4
+2026-12-14,glass,4
 2026-12-14,going,2
 2026-12-14,green,3
 2026-12-14,ground,4
@@ -612,25 +614,23 @@ period,Term,Count
 2026-12-14,height src width,16
 2026-12-14,holiday,5
 2026-12-14,holiday decorating,2
-2026-12-14,home,76
-2026-12-14,home decor,29
+2026-12-14,home,78
+2026-12-14,home decor,32
 2026-12-14,home decor discover,3
 2026-12-14,home decor finds,2
-2026-12-14,home decor ideas,12
+2026-12-14,home decor ideas,14
 2026-12-14,home design,10
 2026-12-14,home design trends,8
 2026-12-14,home trends,2
 2026-12-14,home trends designers,2
-2026-12-14,homedecor,9
-2026-12-14,homes,16
+2026-12-14,homedecor,10
+2026-12-14,homes,18
 2026-12-14,homes gardens,4
 2026-12-14,house,28
 2026-12-14,house beautiful,6
 2026-12-14,house digest,10
 2026-12-14,idea,3
-2026-12-14,ideas,38
-2026-12-14,ideas stylish,3
-2026-12-14,ideas stylish home,3
+2026-12-14,ideas,42
 2026-12-14,identity,3
 2026-12-14,ikea,8
 2026-12-14,image,16
@@ -639,65 +639,67 @@ period,Term,Count
 2026-12-14,img,16
 2026-12-14,img alt,16
 2026-12-14,img alt class,16
+2026-12-14,inch,5
 2026-12-14,inside,6
-2026-12-14,instead,3
-2026-12-14,interior,58
-2026-12-14,interior design,33
-2026-12-14,interior design trends,17
+2026-12-14,interior,59
+2026-12-14,interior design,35
+2026-12-14,interior design trends,16
 2026-12-14,interior designers,4
 2026-12-14,interior designers swear,2
 2026-12-14,interior ideas,3
-2026-12-14,interiordesign,7
+2026-12-14,interiordesign,6
 2026-12-14,interiors,4
-2026-12-14,just,4
+2026-12-14,introducing,5
+2026-12-14,just,5
 2026-12-14,kitchen,16
-2026-12-14,lamp,8
+2026-12-14,lamp,5
 2026-12-14,landscape,7
 2026-12-14,large,3
 2026-12-14,latest,5
 2026-12-14,leave,4
-2026-12-14,leaving,4
+2026-12-14,leaving,1
 2026-12-14,life,5
 2026-12-14,like,4
 2026-12-14,live,3
-2026-12-14,living,22
+2026-12-14,living,21
 2026-12-14,living room,9
 2026-12-14,living room feel,2
+2026-12-14,living space,3
 2026-12-14,located,8
-2026-12-14,long,4
-2026-12-14,look,15
+2026-12-14,long,5
+2026-12-14,look,18
 2026-12-14,look bigger,1
-2026-12-14,looking,5
-2026-12-14,looks,3
-2026-12-14,love,5
-2026-12-14,luxury,11
+2026-12-14,looking,4
+2026-12-14,looks,7
+2026-12-14,love,6
+2026-12-14,luxury,10
 2026-12-14,magazine,2
 2026-12-14,main,3
 2026-12-14,major,2
-2026-12-14,make,15
-2026-12-14,make small,4
+2026-12-14,make,18
+2026-12-14,make home,1
+2026-12-14,make small,7
 2026-12-14,makeover,4
 2026-12-14,makes,2
 2026-12-14,mid,3
 2026-12-14,mid century,3
 2026-12-14,mid century modern,2
 2026-12-14,middle,1
-2026-12-14,modern,14
+2026-12-14,modern,17
 2026-12-14,modern home,3
-2026-12-14,moment,1
 2026-12-14,national,1
-2026-12-14,need,7
+2026-12-14,need,5
 2026-12-14,needs,4
 2026-12-14,new,21
 2026-12-14,new year,4
 2026-12-14,noopener,4
 2026-12-14,nostalgic,4
-2026-12-14,open,13
+2026-12-14,open,12
 2026-12-14,organization,6
 2026-12-14,outdated,4
 2026-12-14,park,5
-2026-12-14,people,6
-2026-12-14,personal,2
+2026-12-14,people,8
+2026-12-14,personal,1
 2026-12-14,pinterest,3
 2026-12-14,plus,4
 2026-12-14,post,52
@@ -707,9 +709,9 @@ period,Term,Count
 2026-12-14,post thumbnail post,16
 2026-12-14,post thumbnail size,16
 2026-12-14,predict,4
-2026-12-14,private,6
+2026-12-14,private,5
 2026-12-14,pro,6
-2026-12-14,project,3
+2026-12-14,project,5
 2026-12-14,projects,7
 2026-12-14,public,5
 2026-12-14,purpose,3
@@ -721,10 +723,11 @@ period,Term,Count
 2026-12-14,rel noopener,4
 2026-12-14,relationship,3
 2026-12-14,renovation,5
+2026-12-14,renter,3
 2026-12-14,report,2
 2026-12-14,room,23
-2026-12-14,room decor,5
-2026-12-14,room decor ideas,5
+2026-12-14,room decor,6
+2026-12-14,room decor ideas,6
 2026-12-14,room feel,2
 2026-12-14,rooms,5
 2026-12-14,rustic,6
@@ -735,49 +738,45 @@ period,Term,Count
 2026-12-14,rws title,16
 2026-12-14,rws title style,16
 2026-12-14,safety,5
-2026-12-14,saving,1
+2026-12-14,saving,3
 2026-12-14,say,8
 2026-12-14,scale,3
-2026-12-14,season,1
+2026-12-14,season,3
 2026-12-14,seeing,4
 2026-12-14,set,4
-2026-12-14,sharing,4
 2026-12-14,shift,5
+2026-12-14,shop,5
 2026-12-14,short,3
-2026-12-14,shorts,14
-2026-12-14,simple,9
+2026-12-14,shorts,17
+2026-12-14,simple,11
 2026-12-14,site,4
 2026-12-14,size,16
 2026-12-14,size post,16
 2026-12-14,size post thumbnail,16
-2026-12-14,small,30
-2026-12-14,small apartment,14
+2026-12-14,small,29
+2026-12-14,small apartment,17
 2026-12-14,small apartments,3
 2026-12-14,small living,4
 2026-12-14,small living room,4
-2026-12-14,small space,3
 2026-12-14,sofa,5
 2026-12-14,southern,4
 2026-12-14,southern living,2
-2026-12-14,space,20
-2026-12-14,space saving,1
-2026-12-14,spaces,15
+2026-12-14,space,19
+2026-12-14,space saving,3
+2026-12-14,spaces,14
 2026-12-14,src,16
 2026-12-14,src width,16
 2026-12-14,src width class,16
-2026-12-14,storage,2
+2026-12-14,storage,4
 2026-12-14,studio,6
-2026-12-14,stunning,5
-2026-12-14,style,27
+2026-12-14,style,28
 2026-12-14,style text,16
 2026-12-14,style text align,16
-2026-12-14,styling,4
-2026-12-14,stylish,6
-2026-12-14,stylish home,3
+2026-12-14,stylish,5
 2026-12-14,surprising,1
 2026-12-14,swear,2
 2026-12-14,taking,4
-2026-12-14,target,4
+2026-12-14,target,5
 2026-12-14,text,16
 2026-12-14,text align,16
 2026-12-14,text align center,16
@@ -786,50 +785,53 @@ period,Term,Count
 2026-12-14,thumbnail post image,16
 2026-12-14,thumbnail size,16
 2026-12-14,thumbnail size post,16
-2026-12-14,time,9
+2026-12-14,time,10
 2026-12-14,timeless,5
-2026-12-14,tiny,7
+2026-12-14,tiny,6
 2026-12-14,tiny apartment,3
-2026-12-14,tips,3
+2026-12-14,tips,4
 2026-12-14,title,16
 2026-12-14,title style,16
 2026-12-14,title style text,16
 2026-12-14,today,6
-2026-12-14,tour,4
-2026-12-14,transform,8
+2026-12-14,tour,3
+2026-12-14,transform,7
 2026-12-14,tree,7
-2026-12-14,trend,21
-2026-12-14,trends,72
+2026-12-14,trend,24
+2026-12-14,trends,71
 2026-12-14,trends designers,5
 2026-12-14,trends designers say,2
 2026-12-14,trends look,4
 2026-12-14,trends real,4
 2026-12-14,trends real simple,4
-2026-12-14,tricks,1
+2026-12-14,tricks,2
+2026-12-14,try,3
 2026-12-14,turn,3
-2026-12-14,turning,3
 2026-12-14,turns,3
 2026-12-14,upgrade,5
 2026-12-14,urban,7
 2026-12-14,use,7
 2026-12-14,various,4
 2026-12-14,veranda,4
-2026-12-14,video,7
+2026-12-14,video,6
 2026-12-14,view,3
-2026-12-14,vintage,8
+2026-12-14,vintage,7
 2026-12-14,wall,9
-2026-12-14,warm,8
-2026-12-14,watch,8
-2026-12-14,water,5
+2026-12-14,warm,6
+2026-12-14,watch,5
+2026-12-14,water,6
 2026-12-14,way,5
 2026-12-14,ways,9
-2026-12-14,welcome,5
+2026-12-14,ways make,3
+2026-12-14,ways make small,3
+2026-12-14,welcome,4
 2026-12-14,white,4
 2026-12-14,width,17
 2026-12-14,width class,16
 2026-12-14,width class rws,16
 2026-12-14,wind,3
 2026-12-14,wood,2
+2026-12-14,work,5
 2026-12-14,world,3
 2026-12-14,worth,5
 2026-12-14,yahoo,6
