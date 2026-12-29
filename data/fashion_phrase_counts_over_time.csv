@@ -1,16 +1,9 @@
 period,Term,Count
-2026-11-09,design,1
 2026-11-09,fall,1
-2026-11-09,graphic,1
-2026-11-09,green,1
 2026-11-09,jane,1
-2026-11-09,life,1
-2026-11-09,loud,2
 2026-11-09,mary,1
 2026-11-09,mary jane,1
-2026-11-09,perfect,1
-2026-11-09,shirt,1
-2026-11-09,streetwear,3
+2026-11-09,streetwear,2
 2026-11-09,style,2
 2026-11-09,vibes,1
 2026-11-16,airjordan,1
@@ -22,10 +15,9 @@ period,Term,Count
 2026-11-16,cat unbox sneakers,1
 2026-11-16,collection,1
 2026-11-16,fall,2
-2026-11-16,fashion,8
-2026-11-16,fashion look,4
-2026-11-16,fashion trend,2
-2026-11-16,graphic,2
+2026-11-16,fashion,10
+2026-11-16,fashion trend,4
+2026-11-16,forecast,4
 2026-11-16,jane,2
 2026-11-16,jordan,1
 2026-11-16,jordan black,1
@@ -34,23 +26,21 @@ period,Term,Count
 2026-11-16,like,5
 2026-11-16,long,2
 2026-11-16,look,4
-2026-11-16,loud,1
 2026-11-16,mary,2
 2026-11-16,mary jane,2
 2026-11-16,new,3
 2026-11-16,premium,1
+2026-11-16,premium winter,1
 2026-11-16,shirt,1
 2026-11-16,shorts,1
 2026-11-16,sneakers,1
 2026-11-16,sneakers streetwear,1
 2026-11-16,sneakers streetwear airjordan,1
-2026-11-16,song,3
 2026-11-16,street,1
 2026-11-16,streetwear,5
 2026-11-16,streetwear airjordan,1
 2026-11-16,style,2
-2026-11-16,sweatshirt,1
-2026-11-16,trend,2
+2026-11-16,trend,4
 2026-11-16,unbox,1
 2026-11-16,unbox sneakers,1
 2026-11-16,unbox sneakers streetwear,1
@@ -69,54 +59,68 @@ period,Term,Count
 2026-11-23,spring,2
 2026-11-23,spring fashion,2
 2026-11-23,trend,6
-2026-11-23,wwd,4
 2026-11-30,best,2
 2026-11-30,biggest,4
-2026-11-30,bring,2
 2026-11-30,buying,2
+2026-11-30,collection,2
 2026-11-30,color,4
-2026-11-30,fashion,14
-2026-11-30,fashion trend,6
-2026-11-30,fashion trend surprisingly,6
-2026-11-30,fashion trends,4
-2026-11-30,history,6
-2026-11-30,long,6
-2026-11-30,long history,6
+2026-11-30,fashion,22
+2026-11-30,fashion trend,10
+2026-11-30,fashion trend surprisingly,8
+2026-11-30,fashion trends,8
+2026-11-30,fashion trends taking,2
+2026-11-30,heuritech,4
+2026-11-30,history,8
+2026-11-30,key,4
+2026-11-30,know,2
+2026-11-30,long,8
+2026-11-30,long history,8
 2026-11-30,looking,2
 2026-11-30,magazine,2
 2026-11-30,men,2
 2026-11-30,men fashion,2
-2026-11-30,outerwear,6
-2026-11-30,outerwear fashion,6
-2026-11-30,outerwear fashion trend,6
+2026-11-30,men fashion trends,2
+2026-11-30,outerwear,8
+2026-11-30,outerwear fashion,8
+2026-11-30,outerwear fashion trend,8
 2026-11-30,outfits,2
-2026-11-30,predictions,2
+2026-11-30,post,2
+2026-11-30,predictions,4
+2026-11-30,premium,2
+2026-11-30,premium winter,2
+2026-11-30,season,2
+2026-11-30,shorts,2
 2026-11-30,spring,2
 2026-11-30,spring summer,2
-2026-11-30,streetwear,2
+2026-11-30,streetwear,4
 2026-11-30,style,2
 2026-11-30,summer,2
-2026-11-30,surprisingly,6
-2026-11-30,surprisingly long,6
-2026-11-30,surprisingly long history,6
+2026-11-30,surprisingly,8
+2026-11-30,surprisingly long,8
+2026-11-30,surprisingly long history,8
+2026-11-30,taking,2
 2026-11-30,thing,2
-2026-11-30,trend,14
-2026-11-30,trend surprisingly,6
-2026-11-30,trend surprisingly long,6
-2026-11-30,trends,8
+2026-11-30,trend,18
+2026-11-30,trend surprisingly,8
+2026-11-30,trend surprisingly long,8
+2026-11-30,trends,14
+2026-11-30,trends taking,2
 2026-11-30,try,2
-2026-11-30,underwear,6
-2026-11-30,underwear outerwear,6
-2026-11-30,underwear outerwear fashion,6
+2026-11-30,underwear,8
+2026-11-30,underwear outerwear,8
+2026-11-30,underwear outerwear fashion,8
+2026-11-30,vogue,2
 2026-11-30,wear,4
-2026-11-30,winter,2
+2026-11-30,winter,6
+2026-11-30,winter fashion,2
+2026-11-30,winter fashion trends,2
 2026-11-30,world,2
 2026-12-07,claire,4
-2026-12-07,don,4
 2026-12-07,elle,4
 2026-12-07,fashion,10
 2026-12-07,fashion trend,4
 2026-12-07,fashion trends,6
+2026-12-07,jackets,4
 2026-12-07,like,4
 2026-12-07,look,2
 2026-12-07,looking,4
@@ -125,8 +129,8 @@ period,Term,Count
 2026-12-07,marie,4
 2026-12-07,marie claire,4
 2026-12-07,new,2
-2026-12-07,right,2
 2026-12-07,season,6
+2026-12-07,shop,2
 2026-12-07,spring,4
 2026-12-07,spring fashion,2
 2026-12-07,start,4
@@ -183,14 +187,12 @@ period,Term,Count
 2026-12-21,bag,6
 2026-12-21,beauty,4
 2026-12-21,beauty trends,4
-2026-12-21,best,6
-2026-12-21,biggest,12
-2026-12-21,biggest fashion,8
-2026-12-21,black,5
+2026-12-21,best,4
+2026-12-21,biggest,8
+2026-12-21,biggest fashion,6
+2026-12-21,black,3
 2026-12-21,black cat,3
 2026-12-21,black cat unbox,1
-2026-12-21,bring,2
-2026-12-21,budget,1
 2026-12-21,buying,4
 2026-12-21,cat,3
 2026-12-21,cat unbox,1
@@ -198,9 +200,9 @@ period,Term,Count
 2026-12-21,channel,3
 2026-12-21,channel new,3
 2026-12-21,channel new clothing,3
-2026-12-21,chicest,6
-2026-12-21,claire,8
-2026-12-21,clothing,5
+2026-12-21,chicest,4
+2026-12-21,claire,6
+2026-12-21,clothing,3
 2026-12-21,clothing collections,3
 2026-12-21,clothing collections arrivals,3
 2026-12-21,collection,1
@@ -208,16 +210,16 @@ period,Term,Count
 2026-12-21,collections arrivals,3
 2026-12-21,collections arrivals outfit,3
 2026-12-21,colour,4
+2026-12-21,colour combinations,4
 2026-12-21,combinations,4
-2026-12-21,cool,8
+2026-12-21,cool,6
 2026-12-21,dated,3
-2026-12-21,denim,6
-2026-12-21,dress,1
-2026-12-21,elle,8
+2026-12-21,dress,2
+2026-12-21,elle,6
 2026-12-21,explore,3
 2026-12-21,explore reels,3
 2026-12-21,explore reels fashionreels,3
-2026-12-21,fashion,43
+2026-12-21,fashion,41
 2026-12-21,fashion beauty,4
 2026-12-21,fashion beauty trends,4
 2026-12-21,fashion style,3
@@ -228,83 +230,77 @@ period,Term,Count
 2026-12-21,fashionreels,3
 2026-12-21,fashionreels channel,3
 2026-12-21,fashionreels channel new,3
-2026-12-21,featuring,1
 2026-12-21,feel,6
 2026-12-21,fyp,4
 2026-12-21,fyp explore,3
 2026-12-21,fyp explore reels,3
-2026-12-21,girl,4
+2026-12-21,game,1
+2026-12-21,girl,2
 2026-12-21,girls,4
-2026-12-21,good,10
-2026-12-21,guide,1
+2026-12-21,good,5
 2026-12-21,help,5
-2026-12-21,holiday,8
+2026-12-21,heuritech,2
+2026-12-21,holiday,7
 2026-12-21,ideas,3
 2026-12-21,ideas styling,3
 2026-12-21,ideas styling tips,3
 2026-12-21,instead,4
 2026-12-21,instead instyle,2
 2026-12-21,instyle,6
-2026-12-21,jeans,6
+2026-12-21,jeans,2
 2026-12-21,jordan,3
 2026-12-21,jordan black,3
 2026-12-21,jordan black cat,3
 2026-12-21,just,1
+2026-12-21,key,4
 2026-12-21,know,2
-2026-12-21,leg,4
 2026-12-21,life,7
 2026-12-21,like,2
 2026-12-21,long,1
-2026-12-21,look,3
+2026-12-21,look,1
 2026-12-21,love,5
 2026-12-21,magazine,2
 2026-12-21,make,6
 2026-12-21,making,3
-2026-12-21,man,2
-2026-12-21,marie,8
-2026-12-21,marie claire,8
+2026-12-21,marie,6
+2026-12-21,marie claire,6
+2026-12-21,market,2
 2026-12-21,men,3
 2026-12-21,men fashion,1
 2026-12-21,modern,2
 2026-12-21,month,1
-2026-12-21,new,18
+2026-12-21,new,16
 2026-12-21,new clothing,3
 2026-12-21,new clothing collections,3
 2026-12-21,new year,4
 2026-12-21,new york,5
 2026-12-21,occasion,3
-2026-12-21,old,1
 2026-12-21,ootd,3
 2026-12-21,ootd trending,3
 2026-12-21,ootd trending viral,3
 2026-12-21,outfit,3
 2026-12-21,outfit ideas,3
 2026-12-21,outfit ideas styling,3
-2026-12-21,outfits,2
-2026-12-21,pair,6
-2026-12-21,party,4
+2026-12-21,pants,2
 2026-12-21,perfect,1
 2026-12-21,plus,1
 2026-12-21,predictions,4
+2026-12-21,product,1
+2026-12-21,reader,2
 2026-12-21,real,5
 2026-12-21,real life,5
 2026-12-21,reels,3
 2026-12-21,reels fashionreels,3
 2026-12-21,reels fashionreels channel,3
-2026-12-21,right,2
-2026-12-21,royal,2
 2026-12-21,season,2
-2026-12-21,shoe,12
-2026-12-21,shoe trends,12
-2026-12-21,shoes,7
+2026-12-21,shop,2
 2026-12-21,shorts,1
 2026-12-21,sneakers,2
 2026-12-21,sneakers streetwear,1
 2026-12-21,sneakers streetwear airjordan,1
-2026-12-21,spring,8
+2026-12-21,spring,6
 2026-12-21,spring summer,4
 2026-12-21,start,4
-2026-12-21,street,2
 2026-12-21,streetwear,7
 2026-12-21,streetwear airjordan,1
 2026-12-21,style,21
@@ -317,218 +313,206 @@ period,Term,Count
 2026-12-21,stylish,4
 2026-12-21,suddenly,4
 2026-12-21,summer,4
-2026-12-21,sweater,5
+2026-12-21,sweater,2
 2026-12-21,taking,2
 2026-12-21,taking elle,2
-2026-12-21,time,2
+2026-12-21,time,1
 2026-12-21,times,4
 2026-12-21,tiny,6
 2026-12-21,tips,3
 2026-12-21,tips occasion,3
-2026-12-21,trend,18
+2026-12-21,trend,16
 2026-12-21,trend predictions,4
 2026-12-21,trending,3
 2026-12-21,trending viral,3
 2026-12-21,trending viral fyp,3
-2026-12-21,trends,51
+2026-12-21,trends,47
 2026-12-21,try,2
 2026-12-21,unbox,1
 2026-12-21,unbox sneakers,1
 2026-12-21,unbox sneakers streetwear,1
-2026-12-21,upgrade,2
 2026-12-21,viral,5
 2026-12-21,viral fyp,3
 2026-12-21,viral fyp explore,3
 2026-12-21,vogue,6
 2026-12-21,wardrobe,3
-2026-12-21,wear,42
+2026-12-21,wear,36
 2026-12-21,wearing,8
+2026-12-21,wearing instead,2
 2026-12-21,wearing wear,4
+2026-12-21,wedding,3
 2026-12-21,welcome,1
-2026-12-21,white,2
-2026-12-21,winter,15
+2026-12-21,winter,13
+2026-12-21,winter style,2
+2026-12-21,woman,4
 2026-12-21,world,2
-2026-12-21,wwd,2
-2026-12-21,year,13
+2026-12-21,year,11
 2026-12-21,york,5
-2026-12-28,beautiful,15
-2026-12-28,beautiful suit,3
-2026-12-28,beautiful suit design,3
+2026-12-28,bag,1
+2026-12-28,beautiful,8
 2026-12-28,beauty,2
 2026-12-28,beauty trends,2
-2026-12-28,beige,4
-2026-12-28,best,12
-2026-12-28,best men,3
-2026-12-28,best worst,6
-2026-12-28,best worst fashion,6
-2026-12-28,black,5
-2026-12-28,bring,1
-2026-12-28,budget,2
-2026-12-28,casual,3
-2026-12-28,channel,2
-2026-12-28,chic,3
+2026-12-28,best,9
+2026-12-28,biggest,2
+2026-12-28,black,2
+2026-12-28,channel,1
 2026-12-28,chicest,8
 2026-12-28,claire,2
-2026-12-28,classy,16
-2026-12-28,clothing,1
-2026-12-28,collection,9
-2026-12-28,color,7
+2026-12-28,classy,7
+2026-12-28,clothing,3
+2026-12-28,collection,7
+2026-12-28,color,2
 2026-12-28,colors,6
-2026-12-28,colour,2
-2026-12-28,combination,3
-2026-12-28,combinations,4
+2026-12-28,colour,4
+2026-12-28,colour combinations,2
+2026-12-28,combinations,5
 2026-12-28,dated,4
-2026-12-28,description,4
-2026-12-28,design,4
-2026-12-28,design fashion,3
-2026-12-28,design fashion onlineshopping,3
-2026-12-28,discover,10
-2026-12-28,don,2
-2026-12-28,dress,10
-2026-12-28,dress wow,3
-2026-12-28,dressing,9
-2026-12-28,elegant,16
-2026-12-28,elevate,3
+2026-12-28,discover,9
+2026-12-28,discover latest,3
+2026-12-28,dress,5
+2026-12-28,dressing,8
+2026-12-28,elevate,10
+2026-12-28,elevate style,10
+2026-12-28,elevate style sneak,9
+2026-12-28,explore,2
 2026-12-28,fall,1
-2026-12-28,fashion,89
+2026-12-28,fashion,121
 2026-12-28,fashion beauty,2
 2026-12-28,fashion beauty trends,2
-2026-12-28,fashion fashiontrends,6
-2026-12-28,fashion look,3
-2026-12-28,fashion onlineshopping,3
-2026-12-28,fashion onlineshopping trending,3
-2026-12-28,fashion outfit,6
-2026-12-28,fashion shorts,3
+2026-12-28,fashion shorts,4
 2026-12-28,fashion style,4
 2026-12-28,fashion trend,8
 2026-12-28,fashion trend predictions,4
-2026-12-28,fashion trends,17
-2026-12-28,fashionfriends,3
-2026-12-28,fashionstyle,4
-2026-12-28,fashiontrends,16
-2026-12-28,fashiontrends dress,3
-2026-12-28,fashiontrends dress wow,3
-2026-12-28,fashiontrends fashionstyle,3
-2026-12-28,featuring,2
-2026-12-28,fyp,4
-2026-12-28,girl,7
-2026-12-28,girls,1
-2026-12-28,green,4
-2026-12-28,guide,3
+2026-12-28,fashion trends,40
+2026-12-28,fashion trends taking,9
+2026-12-28,fashion trends woman,9
+2026-12-28,fashiontrends,10
+2026-12-28,forecast,2
+2026-12-28,fyp,3
+2026-12-28,game,2
+2026-12-28,girl,6
+2026-12-28,girls,4
+2026-12-28,good,1
 2026-12-28,holiday,4
 2026-12-28,ideas,9
-2026-12-28,instead,8
+2026-12-28,instead,12
 2026-12-28,instead instyle,4
 2026-12-28,instyle,4
-2026-12-28,jeans,12
-2026-12-28,know,5
-2026-12-28,kurti,8
+2026-12-28,jackets,1
+2026-12-28,jeans,6
+2026-12-28,know,12
+2026-12-28,know shorts,9
+2026-12-28,know shorts welcome,9
 2026-12-28,latest,11
-2026-12-28,leg,1
-2026-12-28,like,1
-2026-12-28,link,3
-2026-12-28,look,19
-2026-12-28,look classy,8
-2026-12-28,looking,4
-2026-12-28,love,3
-2026-12-28,luxury,5
-2026-12-28,magazine,4
+2026-12-28,like,2
+2026-12-28,link,4
+2026-12-28,long,3
+2026-12-28,look,6
+2026-12-28,looking,5
+2026-12-28,love,1
+2026-12-28,magazine,2
 2026-12-28,make,2
-2026-12-28,man,5
 2026-12-28,marie,2
 2026-12-28,marie claire,2
-2026-12-28,meesho,3
-2026-12-28,men,35
-2026-12-28,men fashion,16
-2026-12-28,men winter,5
-2026-12-28,mensfashion,3
-2026-12-28,modern,3
-2026-12-28,new,15
-2026-12-28,new year,2
-2026-12-28,new york,8
-2026-12-28,new york post,8
-2026-12-28,occasion,1
-2026-12-28,old,3
-2026-12-28,onlineshopping,3
-2026-12-28,onlineshopping trending,3
-2026-12-28,onlineshopping trending shorts,3
-2026-12-28,ootd,1
-2026-12-28,ootdguide,3
-2026-12-28,ord,4
-2026-12-28,outfit,25
-2026-12-28,outfit classy,3
-2026-12-28,outfit ideas,5
+2026-12-28,market,3
+2026-12-28,men,42
+2026-12-28,men fashion,11
+2026-12-28,men fashion trends,3
+2026-12-28,mensfashion,4
+2026-12-28,modern,2
+2026-12-28,new,20
+2026-12-28,new year,3
+2026-12-28,new york,6
+2026-12-28,new york post,6
+2026-12-28,ootd,2
+2026-12-28,outfit,17
+2026-12-28,outfit ideas,8
 2026-12-28,outfits,12
-2026-12-28,party,2
-2026-12-28,perfect,5
-2026-12-28,perfect combination,3
-2026-12-28,plus,4
-2026-12-28,post,9
+2026-12-28,pants,5
+2026-12-28,peek,9
+2026-12-28,peek fashion,9
+2026-12-28,peek fashion trends,9
+2026-12-28,perfect,4
+2026-12-28,plus,7
+2026-12-28,post,7
 2026-12-28,predictions,8
-2026-12-28,premium,6
-2026-12-28,printed,4
-2026-12-28,ready,6
-2026-12-28,right,1
-2026-12-28,royal,4
-2026-12-28,set,6
-2026-12-28,shirt,10
-2026-12-28,shoes,2
-2026-12-28,shorts,25
-2026-12-28,shorts suits,3
-2026-12-28,shorts suits fashiontrends,3
-2026-12-28,shorts viral,4
-2026-12-28,showcase,3
-2026-12-28,song,2
+2026-12-28,premium,5
+2026-12-28,premium winter,1
+2026-12-28,product,4
+2026-12-28,prove,5
+2026-12-28,reader,2
+2026-12-28,ready,14
+2026-12-28,ready elevate,10
+2026-12-28,ready elevate style,10
+2026-12-28,real,2
+2026-12-28,season,1
+2026-12-28,shirt,12
+2026-12-28,shop,3
+2026-12-28,shorts,26
+2026-12-28,shorts fashion,4
+2026-12-28,shorts upgrade,4
+2026-12-28,shorts welcome,9
+2026-12-28,shorts welcome veloura,9
+2026-12-28,sneak,9
+2026-12-28,sneak peek,9
+2026-12-28,sneak peek fashion,9
 2026-12-28,spring,2
 2026-12-28,spring fashion,2
-2026-12-28,step,3
-2026-12-28,street,4
+2026-12-28,street,10
 2026-12-28,streetwear,2
-2026-12-28,style,20
-2026-12-28,styles,3
-2026-12-28,styling,3
+2026-12-28,stunning,4
+2026-12-28,stunning outfit,3
+2026-12-28,style,35
+2026-12-28,style sneak,9
+2026-12-28,style sneak peek,9
+2026-12-28,styles,2
+2026-12-28,styling,4
 2026-12-28,stylish,14
 2026-12-28,suddenly,4
-2026-12-28,suit,7
-2026-12-28,suit design,3
-2026-12-28,suit design fashion,3
-2026-12-28,suits,3
-2026-12-28,suits fashiontrends,3
-2026-12-28,suits fashiontrends dress,3
-2026-12-28,sweater,1
-2026-12-28,sweatshirt,3
+2026-12-28,summer,2
+2026-12-28,sweater,3
+2026-12-28,taking,10
 2026-12-28,thing,4
 2026-12-28,time,4
-2026-12-28,times,5
+2026-12-28,times,7
 2026-12-28,tiny,2
-2026-12-28,trend,20
+2026-12-28,trend,22
 2026-12-28,trend predictions,8
-2026-12-28,trending,13
-2026-12-28,trending shorts,5
-2026-12-28,trending shorts suits,3
-2026-12-28,trends,30
-2026-12-28,trendy,8
-2026-12-28,try,3
-2026-12-28,types,8
-2026-12-28,upgrade,6
-2026-12-28,vibes,1
-2026-12-28,viral,10
-2026-12-28,viral fyp,1
-2026-12-28,want,3
-2026-12-28,wardrobe,5
-2026-12-28,wear,26
-2026-12-28,wearing,8
-2026-12-28,welcome,3
-2026-12-28,white,4
-2026-12-28,winter,17
+2026-12-28,trending,8
+2026-12-28,trends,60
+2026-12-28,trends taking,9
+2026-12-28,trends woman,9
+2026-12-28,trends woman know,9
+2026-12-28,try,5
+2026-12-28,upgrade,11
+2026-12-28,upgrade style,5
+2026-12-28,upgrade winter,3
+2026-12-28,usa,5
+2026-12-28,veloura,9
+2026-12-28,veloura ready,9
+2026-12-28,veloura ready elevate,9
+2026-12-28,video,5
+2026-12-28,viral,1
+2026-12-28,vogue,2
+2026-12-28,want,4
+2026-12-28,wardrobe,3
+2026-12-28,wear,25
+2026-12-28,wearing,12
+2026-12-28,wearing instead,4
+2026-12-28,wedding,4
+2026-12-28,welcome,12
+2026-12-28,welcome veloura,9
+2026-12-28,welcome veloura ready,9
+2026-12-28,winter,21
 2026-12-28,winter fashion,5
-2026-12-28,winter fashion trends,1
-2026-12-28,women,13
+2026-12-28,winter style,3
+2026-12-28,woman,9
+2026-12-28,woman know,9
+2026-12-28,woman know shorts,9
+2026-12-28,women,12
+2026-12-28,women fashion,8
 2026-12-28,world,2
-2026-12-28,worst,6
-2026-12-28,worst fashion,6
-2026-12-28,wow,3
-2026-12-28,year,4
-2026-12-28,york,8
-2026-12-28,york post,8
-2026-12-28,ytshorts,6
+2026-12-28,year,9
+2026-12-28,york,6
+2026-12-28,york post,6
+2026-12-28,youtubeshorts,3
